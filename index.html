@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="KYRIE ELEISON – Biblia Universală: bibliotecă multilingvă de texte sacre, lectură și ascultare.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>KYRIE ELEISON – Biblia Universală</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="symbol">☼</div><div><h1>KYRIE ELEISON</h1><p>BIBLIA UNIVERSALĂ</p></div></div>
+  <span class="tag">LECTURĂ · AUDIO · STUDIU</span>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">O bibliotecă deschisă tuturor</p>
+    <h2>Un singur loc.<br><em>Multe limbi. O lume de înțelepciune.</em></h2>
+    <p>Explorează Vechiul și Noul Testament, compară ediții și ascultă textele disponibile în limba aleasă.</p>
+  </section>
+  <section class="toolbar">
+    <label>Limba textului<select id="language">
+      <option value="ro">Română</option><option value="en">English</option><option value="it">Italiano</option>
+      <option value="zh">中文</option><option value="ru">Русский</option><option value="ar">العربية</option>
+      <option value="sw">Kiswahili</option><option value="yo">Yorùbá</option><option value="am">አማርኛ</option>
+      <option value="zu">isiZulu</option><option value="ha">Hausa</option>
+    </select></label>
+    <label>Testament<select id="testament"><option value="all">Toată Biblia</option><option value="old">Vechiul Testament</option><option value="new">Noul Testament</option></select></label>
+    <label>Caută<input id="search" type="search" placeholder="Carte, capitol sau cuvânt…"></label>
+  </section>
+  <section class="reader-grid">
+    <aside class="panel">
+      <div class="panel-title"><h3>Cuprins</h3><span id="book-count">0 cărți</span></div>
+      <div id="books" class="book-list"></div>
+    </aside>
+    <article class="panel reading">
+      <div class="reading-head"><div><p class="eyebrow" id="section-label">LECTURĂ</p><h3 id="chapter-title">Bine ai venit</h3></div><div class="actions"><button id="prev" aria-label="Capitolul anterior">←</button><button id="next" aria-label="Capitolul următor">→</button></div></div>
+      <div id="passage" class="passage">
+        <p class="welcome">Alege o carte din cuprins pentru a începe.</p>
+        <p class="notice">Această versiune este o platformă de lectură. Pentru a afișa integral textul fiecărei traduceri, adaugă ediții autorizate în format JSON din secțiunea „Importă ediție”.</p>
+      </div>
+      <div class="reader-actions"><button class="primary" id="speak">▶ Ascultă cu vocea dispozitivului</button><button id="stop">■ Oprește</button></div>
+    </article>
+  </section>
+  <section class="panel import-panel">
+    <div><p class="eyebrow">EXTINDE BIBLIOTECA</p><h3>Importă o ediție autorizată</h3><p>Încarcă un fișier JSON cu textul unei traduceri pe care ai dreptul să o folosești. Edițiile importate sunt păstrate local în acest browser.</p></div>
+    <label class="file-button">Alege fișier JSON<input id="edition-file" type="file" accept=".json,application/json"></label>
+    <button id="export" class="subtle">Descarcă exemplu JSON</button>
+    <p id="import-status" class="status" role="status"></p>
+  </section>
+  <section class="info">
+    <div><span>01</span><h3>Canon extins</h3><p>Structură pregătită pentru ediții canonice și deuterocanonice, în funcție de tradiție.</p></div>
+    <div><span>02</span><h3>Mai multe limbi</h3><p>Română, engleză, italiană, chineză, rusă, arabă și limbi africane multiple.</p></div>
+    <div><span>03</span><h3>Carte audio</h3><p>Redare prin sinteza vocală disponibilă pe dispozitiv; vocile depind de sistem.</p></div>
+  </section>
+</main>
+<footer><strong>KYRIE ELEISON</strong><span>Un proiect de lectură, dialog și cunoaștere.</span><span>Versiunea 1.0 · PWA</span></footer>
+<script src="app.js"></script>
+</body></html>
